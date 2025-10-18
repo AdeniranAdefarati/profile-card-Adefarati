@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-testid="html-root">
+<head data-testid="head">
+  <meta charset="UTF-8" data-testid="meta-charset">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" data-testid="meta-viewport">
+  <title data-testid="title">Fatanmi Adeniran | Profile Card</title>
+  <link rel="stylesheet" href="style.css" data-testid="stylesheet-link">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" data-testid="fontawesome-link">
+</head>
+
+<body data-testid="body">
+    <div class="profile-card" data-testid="profile-card">
+        <div class="header" data-testid="header">
+        <img src="image/profile card image.jpeg" alt="Profile Photo" class="profile-img" data-testid="profile-img">
+        </div>
+
+        <div class="about" data-testid="about-section">
+            <h1 data-testid="name">Fatanmi Adeniran</h1>
+            <p data-testid="about-text">
+                A frontend web developer experienced in <strong data-testid="skills">HTML, CSS, JavaScript, and React</strong>.
+                Dedicated to building clean, responsive, and accessible web experiences. I enjoy turning complex ideas into elegant, interactive interfaces that perform beautifully on every device.
+            </p>
+        </div>
+
+        <div class="time-box" data-testid="time-box">
+        Current time: <span id="time" data-testid="time"></span>
+        </div>
+
+        <div class="socials" data-testid="socials-section">
+            <h2 data-testid="socials-title">Let's Connect here</h2>
+            <div class="icons" data-testid="social-icons">
+                <a href="https://www.linkedin.com/in/fatanmi-adeniran-21540038b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+                target="_blank" aria-label="LinkedIn" data-testid="linkedin-link"><i class="fab fa-linkedin-in" data-testid="linkedin-icon"></i></a>
+
+                <a href="https://github.com/AdeniranAdefarati" target="_blank" aria-label="GitHub" data-testid="github-link"><i class="fab fa-github" data-testid="github-icon"></i></a>
+
+                <a href="https://x.com/AAdefarati26667" target="_blank" aria-label="Twitter" data-testid="twitter-link"><i class="fab fa-x-twitter" data-testid="twitter-icon"></i></a>
+
+                <a href="mailto:adeniranadefarti@gmail.com" target="_blank" aria-label="Email" data-testid="email-link"><i class="fas fa-envelope" data-testid="email-icon"></i></a>
+            </div>
+        </div>
+
+        <div class="hobby-section" data-testid="hobby-section">
+            <h3 data-testid="hobby-title"><i class="fa-solid fa-heart" data-testid="hobby-icon"></i> Hobbies</h3>
+            <div class="tags" data-testid="hobby-tags">
+                <span data-testid="hobby-gaming">Gaming</span>
+                <span data-testid="hobby-coding">Coding</span>
+            </div>
+        </div>
+
+        <div class="dislike-section" data-testid="dislike-section">
+            <h3 data-testid="dislike-title"><i class="fa-solid fa-thumbs-down"data-testid="dislike-icon"></i> Dislikes</h3>
+            <div class="tags dislikes" data-testid="dislike-tags">
+                <span data-testid="dislike-negativity">Negativity</span>
+                <span data-testid="dislike-procrastination">Procrastination</span>
+            </div>
+        </div>
+    </div>
+
+  <script src="script.js" data-testid="script"></script>
+</body>
+</html>
